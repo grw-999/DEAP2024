@@ -1,7 +1,7 @@
 {
-    "latest_version": "0.9.8",
+    "latest_version": "0.9.8.1",
 	"latest_database_version": "5.00",
 	"status": "Beta",
-    "release date": "9 December 2026",
-    "release_notes": "Addition of overlay design. Additional help pages"
+    "release date": "11 December 2026",
+    "release_notes": "Addition of localisation. Additional and modified help pages"
 }
