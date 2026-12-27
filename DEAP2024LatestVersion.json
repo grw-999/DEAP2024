@@ -1,7 +1,8 @@
 {
-    "latest_version": "0.9.9.0",
+    "latest_version": "0.9.9.1",
 	"latest_database_version": "5.00",
 	"status": "Beta",
-    "release date": "25 December 2026",
-    "release_notes": ""
+	"clean_install": "yes",
+    "release date": "27 December 2026",
+    "release_notes": "External release"
 }
